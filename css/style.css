@@ -1,0 +1,41 @@
+.box1{
+    
+    background-color: aqua;
+}
+.box2{
+    
+    background-color: blueviolet;
+}
+.box3{
+    
+    
+    background-color: brown;
+}
+.box4{
+    
+    
+    background-color: rgb(2, 40, 40);
+}
+.cq1{
+    
+    background-color: rgb(110, 110, 9);
+}
+.cq2{
+    
+    background-color: aqua;
+}
+.cq3{
+    
+    background-color: rgb(4, 80, 54);
+}
+.cq4{
+    
+    background-color: red;
+}
+.comm{
+    height: 200px;
+    width: 200px;
+}
+.cicrle{
+    border-radius: 200px;
+}
